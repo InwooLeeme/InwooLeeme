@@ -15,7 +15,7 @@
 
 - ### SK SKALA 4기 <sup>2026.07 – 2026.12</sup>
 
-  *교육생 (수료 예정)*
+  *교육생 (수료)*
 
 ## Activity
 
@@ -43,13 +43,21 @@
 
 ## Projects
 
+- ### TMI, 회전기계 설비 모니터링·AI 고장 진단 <sup>2026.10 – 2026.12</sup>
+
+  *6인 팀 프로젝트, 센서 데이터 파이프라인·Infra/DevOps·FE 담당* | 비공개 레포
+
+  - 설비 20대·센서 135개의 1초 값과 고장 모양 8종을 재현하는 데이터 생성기 개발 (FastAPI · PostgreSQL · Redis)
+  - GitHub Actions 기반 AWS EKS 자동 배포 구축, 테스트 병렬화로 백엔드 CI **9분 14초 → 6분 37초**
+  - 대시보드·설비 현황·AI 진단·정비 보고서 화면 개발 (React · TypeScript)
+  - Kafka로 데이터 생성과 처리를 분리하고, 연결이 끊기면 디스크에 보관했다가 순서대로 재전송
+
 - ### MCP Assistant <sup>2025.03 – 2025.06</sup>
 
   *MCP 서버·AI 에이전트 개발, 논문 작성* | [Source Code](https://github.com/InwooLeeme/mcp-assistant) · [Paper](https://www.dbpia.co.kr/journal/articleDetail?nodeId=NODE12288718)
 
   - 음성 명령으로 음악 재생·PC 애플리케이션 실행을 수행하는 개인 비서 (AutoGen · MCP · FastAPI · React · Electron)
-  - 후속 개발에서 의도 분석과 실행 계획을 하나의 LLM이 담당하도록 구조 변경 → 명령당 LLM 호출 **3회 → 1회**
-  - 클라이언트를 Electron·React에서 Tauri·Next.js로 전환
+  - 중복된 LLM 호출을 제거해 명령당 호출 **3회 → 2회**, 응답 시간 **약 5초 → 2초**
 
 - ### Molecular Toxicity Prediction
 
@@ -107,6 +115,7 @@
 
 | 취득일 | 자격증 | 발급 기관 |
 | :--- | :--- | :--- |
+| **2026.12** | SQL 개발자 (SQLD) | 한국데이터산업진흥원 |
 | **2026.03** | 데이터분석 준전문가 (ADsP) | 한국데이터산업진흥원 |
 | **2025.12** | 정보처리기사 | 한국산업인력공단 |
 | **2025.10** | 한국사능력검정시험 1급 | 국사편찬위원회 |
@@ -115,9 +124,9 @@
 
 | 분야 | 기술 |
 | :--- | :--- |
-| **Languages** | <img src="https://skillicons.dev/icons?i=cpp,py,ts,js,java" height="36" alt="C++, Python, TypeScript, JavaScript, Java" /> |
-| **Backend** | <img src="https://skillicons.dev/icons?i=fastapi,spring" height="36" alt="FastAPI, Spring" /> |
+| **Languages** | <img src="https://skillicons.dev/icons?i=cpp,py,ts,js" height="36" alt="C++, Python, TypeScript, JavaScript" /> |
+| **Backend** | <img src="https://skillicons.dev/icons?i=fastapi,kafka" height="36" alt="FastAPI, Kafka" /> |
 | **Frontend** | <img src="https://skillicons.dev/icons?i=nextjs,react,vue,electron" height="36" alt="Next.js, React, Vue, Electron" /> |
-| **Database** | <img src="https://skillicons.dev/icons?i=postgres,sqlite" height="36" alt="PostgreSQL, SQLite" /> |
-| **DevOps · Tools** | <img src="https://skillicons.dev/icons?i=docker,githubactions,linux,git,vercel" height="36" alt="Docker, GitHub Actions, Linux, Git, Vercel" /> <br/> ![Amazon EKS](https://img.shields.io/badge/Amazon%20EKS-FF9900?style=flat-square&logo=amazoneks&logoColor=white) ![Argo CD](https://img.shields.io/badge/Argo%20CD-EF7B4D?style=flat-square&logo=argo&logoColor=white) |
+| **Database** | <img src="https://skillicons.dev/icons?i=postgres,redis,sqlite" height="36" alt="PostgreSQL, Redis, SQLite" /> |
+| **DevOps · Tools** | <img src="https://skillicons.dev/icons?i=docker,githubactions,linux,git,vercel" height="36" alt="Docker, GitHub Actions, Linux, Git, Vercel" /> <br/> ![Amazon EKS](https://img.shields.io/badge/Amazon%20EKS-FF9900?style=flat-square&logo=amazoneks&logoColor=white) |
 | **AI · Agent** | ![LangGraph](https://img.shields.io/badge/LangGraph-1C3C3C?style=flat-square&logo=langchain&logoColor=white) ![MCP](https://img.shields.io/badge/MCP-191919?style=flat-square) ![Whisper](https://img.shields.io/badge/Whisper-412991?style=flat-square&logo=openai&logoColor=white) |
