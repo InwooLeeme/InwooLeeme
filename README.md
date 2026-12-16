@@ -58,7 +58,6 @@
 
   - 음성 명령으로 음악 재생·PC 애플리케이션 실행을 수행하는 개인 비서 (AutoGen · MCP · FastAPI · React · Electron)
   - 중복된 LLM 호출을 제거해 명령당 호출 **3회 → 2회**, 응답 시간 **약 5초 → 2초**
-  - 후속 개발에서 클라이언트를 Electron·React에서 Tauri·Next.js로 전환
 
 - ### Molecular Toxicity Prediction
 
