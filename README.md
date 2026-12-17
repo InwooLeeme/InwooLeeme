@@ -61,7 +61,7 @@
 
 - ### Incident Response Agent <sup>2026.10</sup>
 
-  *개인 프로젝트, 기존 에이전트 코드 개선* | [Source Code](https://github.com/InwooLeeme/ai_mini_project)
+  *개인 프로젝트, 근거 검색과 답변 검증 개선* | [Source Code](https://github.com/InwooLeeme/ai_mini_project)
 
   - 모니터링 수치와 장애 대응 매뉴얼을 근거로 원인을 진단하는 에이전트 (LangGraph · MCP · FastAPI · LangSmith)
   - 키워드 일치 방식의 매뉴얼 선택을 임베딩 검색과 모델 판정을 결합한 RAG로 교체
