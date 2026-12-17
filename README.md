@@ -57,7 +57,15 @@
   *MCP 서버·AI 에이전트 개발, 논문 작성* | [Source Code](https://github.com/InwooLeeme/mcp-assistant) · [Paper](https://www.dbpia.co.kr/journal/articleDetail?nodeId=NODE12288718)
 
   - 음성 명령으로 음악 재생·PC 애플리케이션 실행을 수행하는 개인 비서 (AutoGen · MCP · FastAPI · React · Electron)
-  - 중복된 LLM 호출을 제거해 명령당 호출 **3회 → 2회**, 응답 시간 **약 5초 → 2초**
+  - LLM이 실행용 파이썬 코드를 만들던 단계를 없애고 더 가벼운 모델로 교체해 응답 시간 **약 5초 → 2초**
+
+- ### Incident Response Agent <sup>2026.10</sup>
+
+  *개인 프로젝트, 기존 에이전트 코드 개선* | [Source Code](https://github.com/InwooLeeme/ai_mini_project)
+
+  - 모니터링 수치와 장애 대응 매뉴얼을 근거로 원인을 진단하는 에이전트 (LangGraph · MCP · FastAPI · LangSmith)
+  - 키워드 일치 방식의 매뉴얼 선택을 임베딩 검색과 모델 판정을 결합한 RAG로 교체
+  - 답변의 수치는 코드로, 의미는 별도 모델로 검증하고 통과하지 못하면 확인된 수치만 안내
 
 - ### Molecular Toxicity Prediction
 
@@ -65,7 +73,7 @@
 
   - 분자 특성·모델 비교 실험 (Random Forest · ExtraTrees · XGBoost · LightGBM), 최종 학습·예측 노트북 구현
   - 분자 골격을 고려한 학습·검증 데이터 분리로 데이터 누수 점검
-  - Random Forest·ExtraTrees 앙상블로 **F1 0.8483**
+  - Random Forest·ExtraTrees 앙상블로 **F1 0.8381**
 
 - ### NASDAQ Pattern Chart
 
