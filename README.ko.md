@@ -50,14 +50,13 @@ SKALA 최종 프로젝트 90팀 중 5위 · 비공개 레포</p>
 <h3><img src="./assets/mcp.svg" alt="" width="32" height="32" align="middle"> &nbsp;PC 음성 비서 &nbsp; <strong><code>2025</code></strong></h3>
 
 <p><strong>AI 에이전트 · 로컬 실행 서버 개발 (4인 캡스톤)</strong><br>
-<a href="https://www.dbpia.co.kr/journal/articleDetail?nodeId=NODE12288718">논문</a> · <a href="https://github.com/InwooLeeme/mcp-assistant">2026 재구축 코드</a></p>
+<a href="https://www.dbpia.co.kr/journal/articleDetail?nodeId=NODE12288718">논문</a> · <a href="https://github.com/InwooLeeme/mcp-assistant">코드</a></p>
 
 - 음성 명령으로 유튜브·메모장 실행 등 PC를 제어하는 비서
 - 실행 코드를 생성하던 LLM 호출을 없애고(**3회 → 2회**) 모델을 경량화해 응답 시간 **약 5초 → 2초**
 - 한국정보기술학회 대학생 논문경진대회 **우수논문상**
-- 2026년에 MCP 서버를 적용해 혼자 재구축
 
-<p><code>AutoGen</code> <code>FastAPI</code> <code>React</code> <code>Electron</code> <code>MCP</code></p>
+<p><code>AutoGen</code> <code>FastAPI</code> <code>React</code> <code>Electron</code></p>
 
 ## 문제 해결
 

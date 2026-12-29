@@ -50,14 +50,13 @@
 <h3><img src="./assets/mcp.svg" alt="" width="32" height="32" align="middle"> &nbsp;PC Voice Assistant &nbsp; <strong><code>2025</code></strong></h3>
 
 <p><strong>AI Agent &amp; Local Execution Server (Capstone, Team of 4)</strong><br>
-<a href="https://www.dbpia.co.kr/journal/articleDetail?nodeId=NODE12288718">Paper (Korean)</a> · <a href="https://github.com/InwooLeeme/mcp-assistant">2026 Rebuild</a></p>
+<a href="https://www.dbpia.co.kr/journal/articleDetail?nodeId=NODE12288718">Paper (Korean)</a> · <a href="https://github.com/InwooLeeme/mcp-assistant">Code</a></p>
 
 - Controls a PC by voice, such as opening YouTube or Notepad
 - Removed the LLM call that generated execution code (**3 → 2 calls**) and switched to a lighter model, reducing response time from **about 5s to 2s**
 - **Excellent Paper Award**, Korean Institute of Information Technology undergraduate paper competition
-- Rebuilt it on my own in 2026 with an MCP server
 
-<p><code>AutoGen</code> <code>FastAPI</code> <code>React</code> <code>Electron</code> <code>MCP</code></p>
+<p><code>AutoGen</code> <code>FastAPI</code> <code>React</code> <code>Electron</code></p>
 
 ## Problem Solving
 
