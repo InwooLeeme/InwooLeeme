@@ -22,23 +22,23 @@ SKALA 최종 프로젝트 90팀 중 5위 · 비공개 레포</p>
 - 설비 20대·센서 135개의 1초 값과 고장 모양 **8종**을 재현하는 데이터 생성기 단독 개발
 - AWS EKS 자동 배포 구성, 테스트 병렬화로 백엔드 CI 시간 **28% 단축** (9분 14초 → 6분 37초)
 - 목 서버와 OpenAPI 타입 자동 생성으로 화면을 먼저 완성, 실제 API 연결 **3일 만에** 배포 환경 시연
-- 시연 후 팀이 제안한 Kafka 구조를 구현, 연결이 끊기면 값을 디스크에 보관했다가 순서대로 재전송
+- 팀이 제안한 Kafka 구조를 구현, 연결이 끊기면 값을 디스크에 보관했다가 순서대로 재전송
 
 <p><code>Python</code> <code>FastAPI</code> <code>PostgreSQL</code> <code>Redis</code> <code>Kafka</code> <code>React</code> <code>TypeScript</code> <code>AWS EKS</code> <code>GitHub Actions</code></p>
 
 <h3><img src="./assets/solar.svg" alt="" width="32" height="32" align="middle"> &nbsp;<a href="https://github.com/InwooLeeme/aiOps">태양광 발전량 예측 AIOps</a> &nbsp; <strong><code>2026.10–12</code></strong></h3>
 
-<p><strong>개발 구현 (5인 팀, 이후 개인 개선)</strong></p>
+<p><strong>개발 구현 (5인 팀)</strong></p>
 
 - 제주 지역의 다음 날 총발전량 예측, 성능 저하 감시·자동 재학습·검증 후 모델 교체
-- 팀 과제 이후 대상일 기상예보를 입력에 추가해 2024년 테스트 RMSE **515 → 298MWh** (하루 전 예보, 201일)
+- 대상일 기상예보를 입력에 추가해 2024년 테스트 RMSE **515 → 298MWh** (하루 전 예보, 201일)
 - 전날 값 유지 방식(623MWh)보다 오차 **52% 감소**
 
 <p><code>Python</code> <code>FastAPI</code> <code>MLflow</code> <code>Docker</code> <code>GitHub Actions</code></p>
 
 <h3><img src="./assets/incident.svg" alt="" width="32" height="32" align="middle"> &nbsp;<a href="https://github.com/InwooLeeme/ai_mini_project">장애 대응 에이전트</a> &nbsp; <strong><code>2026.10</code></strong></h3>
 
-<p><strong>개인 프로젝트</strong> (수업 코드에서 시작해 기능 추가)</p>
+<p><strong>개인 프로젝트</strong></p>
 
 - 모니터링 수치와 장애 대응 매뉴얼을 근거로 원인을 진단
 - 키워드 일치 방식의 매뉴얼 선택을 임베딩 검색 + 모델 판정 RAG로 교체
@@ -56,7 +56,7 @@ SKALA 최종 프로젝트 90팀 중 5위 · 비공개 레포</p>
 - 실행 코드를 생성하던 LLM 호출을 없애고(**3회 → 2회**) 모델을 경량화해 응답 시간 **약 5초 → 2초**
 - 한국정보기술학회 대학생 논문경진대회 **우수논문상**
 
-<p><code>AutoGen</code> <code>FastAPI</code> <code>React</code> <code>Electron</code></p>
+<p><code>AutoGen</code> <code>FastAPI</code> <code>React</code> <code>Electron</code> <code>MCP</code></p>
 
 ## 문제 해결
 

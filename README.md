@@ -22,23 +22,23 @@
 - Solely built a data generator that simulates 1-second values from 135 sensors on 20 machines, with **8 fault patterns**
 - Set up automated AWS EKS deployment and parallelized tests, cutting backend CI time by **28%** (9m 14s → 6m 37s)
 - Built screens first with a mock server and OpenAPI-generated types, then demoed on the deployed environment **3 days** after connecting the real API
-- After the demo, implemented the Kafka architecture proposed by the team, buffering values to disk during disconnects and resending them in order
+- Implemented the Kafka architecture proposed by the team, buffering values to disk during disconnects and resending them in order
 
 <p><code>Python</code> <code>FastAPI</code> <code>PostgreSQL</code> <code>Redis</code> <code>Kafka</code> <code>React</code> <code>TypeScript</code> <code>AWS EKS</code> <code>GitHub Actions</code></p>
 
 <h3><img src="./assets/solar.svg" alt="" width="32" height="32" align="middle"> &nbsp;<a href="https://github.com/InwooLeeme/aiOps">Solar Power Forecasting AIOps</a> &nbsp; <strong><code>2026.10–12</code></strong></h3>
 
-<p><strong>Development (Team of 5, later improved on my own)</strong></p>
+<p><strong>Development (Team of 5)</strong></p>
 
 - Forecasts next-day total solar generation in Jeju, with performance monitoring, automated retraining and validated model replacement
-- After the team assignment, added target-day weather forecasts, lowering 2024 test RMSE from **515 to 298 MWh** (day-ahead forecasts, 201 days)
+- Added target-day weather forecasts, lowering 2024 test RMSE from **515 to 298 MWh** (day-ahead forecasts, 201 days)
 - **52% lower** error than repeating the previous day (623 MWh)
 
 <p><code>Python</code> <code>FastAPI</code> <code>MLflow</code> <code>Docker</code> <code>GitHub Actions</code></p>
 
 <h3><img src="./assets/incident.svg" alt="" width="32" height="32" align="middle"> &nbsp;<a href="https://github.com/InwooLeeme/ai_mini_project">Incident Response Agent</a> &nbsp; <strong><code>2026.10</code></strong></h3>
 
-<p><strong>Personal Project</strong> (extended from course starter code)</p>
+<p><strong>Personal Project</strong></p>
 
 - Diagnoses incident causes from monitoring metrics and runbooks
 - Replaced keyword-based runbook selection with RAG combining embedding search and model judgment
@@ -56,7 +56,7 @@
 - Removed the LLM call that generated execution code (**3 → 2 calls**) and switched to a lighter model, reducing response time from **about 5s to 2s**
 - **Excellent Paper Award**, Korean Institute of Information Technology undergraduate paper competition
 
-<p><code>AutoGen</code> <code>FastAPI</code> <code>React</code> <code>Electron</code></p>
+<p><code>AutoGen</code> <code>FastAPI</code> <code>React</code> <code>Electron</code> <code>MCP</code></p>
 
 ## Problem Solving
 
