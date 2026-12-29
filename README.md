@@ -1,140 +1,115 @@
-## InwooLeeme's Github
-<br/>
+<h1 align="center">InwooLeeme</h1>
 
-![header](https://capsule-render.vercel.app/api?type=waving&color=gradient&height=250&section=header&text=InwooLeeme&fontSize=80&desc=AI%20Agents%20·%20Algorithms&descAlignY=65&descSize=22)
+<p align="center">
+  <strong>Backend · AI Agent Developer</strong><br>
+  <a href="https://inwooleeme.vercel.app/">Blog</a> &nbsp;&nbsp;
+  <a href="https://velog.io/@inwooleeme/posts">Velog</a> &nbsp;&nbsp;
+  <a href="https://solved.ac/inwooleeme">solved.ac</a> &nbsp;&nbsp;
+  <a href="./README.ko.md">한국어</a>
+</p>
 
-<br/>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=cpp,py,ts,fastapi,kafka,react,nextjs,postgres,redis,docker,githubactions" height="36" alt="C++, Python, TypeScript, FastAPI, Kafka, React, Next.js, PostgreSQL, Redis, Docker, GitHub Actions">
+</p>
 
-문제를 풀고, 만들고, 기록합니다. | [Blog](https://inwooleeme.vercel.app/) · [solved.ac](https://solved.ac/inwooleeme)
+## Selected Projects
 
-## Education
+<h3><img src="./assets/tmi.svg" alt="" width="32" height="32" align="middle"> &nbsp;TMI — Rotating Machinery Monitoring &amp; AI Fault Diagnosis &nbsp; <strong><code>2026.10–12</code></strong></h3>
 
-- ### 전북대학교 <sup>2019.03 – 2026.08</sup>
+<p><strong>Sensor Data Pipeline · Infra/DevOps · Frontend (Team of 6)</strong><br>
+5th of 90 teams in the SKALA final project · Private repository</p>
 
-  *소프트웨어공학과 학사 졸업*
+- Solely built a data generator that simulates 1-second values from 135 sensors on 20 machines, with **8 fault patterns**
+- Set up automated AWS EKS deployment and parallelized tests, cutting backend CI time by **28%** (9m 14s → 6m 37s)
+- Built screens first with a mock server and OpenAPI-generated types, then demoed on the deployed environment **3 days** after connecting the real API
+- After the demo, implemented the Kafka architecture proposed by the team, buffering values to disk during disconnects and resending them in order
 
-- ### SK SKALA 4기 <sup>2026.07 – 2026.12</sup>
+<p><code>Python</code> <code>FastAPI</code> <code>PostgreSQL</code> <code>Redis</code> <code>Kafka</code> <code>React</code> <code>TypeScript</code> <code>AWS EKS</code> <code>GitHub Actions</code></p>
 
-  *교육생 (수료)*
+<h3><img src="./assets/solar.svg" alt="" width="32" height="32" align="middle"> &nbsp;<a href="https://github.com/InwooLeeme/aiOps">Solar Power Forecasting AIOps</a> &nbsp; <strong><code>2026.10–12</code></strong></h3>
 
-## Activity
+<p><strong>Development (Team of 5, later improved on my own)</strong></p>
 
-- ### JBNUPC 출제·운영, 전북대학교 <sup>2024 – 2026</sup>
+- Forecasts next-day total solar generation in Jeju, with performance monitoring, automated retraining and validated model replacement
+- After the team assignment, added target-day weather forecasts, lowering 2024 test RMSE from **515 to 298 MWh** (day-ahead forecasts, 201 days)
+- **52% lower** error than repeating the previous day (623 MWh)
 
-  *problem setter · ALPS, SW중심대학사업단 TA*
+<p><code>Python</code> <code>FastAPI</code> <code>MLflow</code> <code>Docker</code> <code>GitHub Actions</code></p>
 
-  - 2026 — 대회 출제 및 운영 (2026.05.09 개최)
-  - 2025 — F. 성범이의 검증 시험에 답하라! 출제
-  - 2024 — A. 강아지 산책 / E. 문자열을 다루는 문제가 문제다 출제
+<h3><img src="./assets/incident.svg" alt="" width="32" height="32" align="middle"> &nbsp;<a href="https://github.com/InwooLeeme/ai_mini_project">Incident Response Agent</a> &nbsp; <strong><code>2026.10</code></strong></h3>
 
-- ### SKOJ, SKALA 온라인 저지 <sup>2026</sup>
+<p><strong>Personal Project</strong> (extended from course starter code)</p>
 
-  *problem setter* | [SKOJ's site](https://skoj.site/)
+- Diagnoses incident causes from monitoring metrics and runbooks
+- Replaced keyword-based runbook selection with RAG combining embedding search and model judgment
+- Target selection **7/9 → 9/9**, required document retrieval **4/6 → 5/6** (same 9 requests, single run)
+- Checks figures in code and meaning with a separate model; returns only verified figures if checks fail
 
-  - SKALA 교육생 대상 채점 사이트에 약 350문제 출제
-  - 문제 기획·지문 작성·정답 코드 구현·테스트 데이터 제작·검수 담당
+<p><code>LangGraph</code> <code>MCP</code> <code>FastAPI</code> <code>LangSmith</code></p>
 
-- ### ALPS 알고리즘 동아리, 전북대학교 <sup>2024.03 – 2025.12</sup>
+<h3><img src="./assets/mcp.svg" alt="" width="32" height="32" align="middle"> &nbsp;PC Voice Assistant &nbsp; <strong><code>2025</code></strong></h3>
 
-  *member* | [ALPS's site](https://sites.google.com/view/jbnu-alps/alps)
+<p><strong>AI Agent &amp; Local Execution Server (Capstone, Team of 4)</strong><br>
+<a href="https://www.dbpia.co.kr/journal/articleDetail?nodeId=NODE12288718">Paper (Korean)</a> · <a href="https://github.com/InwooLeeme/mcp-assistant">2026 Rebuild</a></p>
 
-  - 주간 문제 풀이 스터디 참여 및 풀이 공유
-  - ICPC·UCPC 대회 참가
+- Controls a PC by voice, such as opening YouTube or Notepad
+- Removed the LLM call that generated execution code (**3 → 2 calls**) and switched to a lighter model, reducing response time from **about 5s to 2s**
+- **Excellent Paper Award**, Korean Institute of Information Technology undergraduate paper competition
+- Rebuilt it on my own in 2026 with an MCP server
 
-## Projects
+<p><code>AutoGen</code> <code>FastAPI</code> <code>React</code> <code>Electron</code> <code>MCP</code></p>
 
-- ### TMI, 회전기계 설비 모니터링·AI 고장 진단 <sup>2026.10 – 2026.12</sup>
+## Problem Solving
 
-  *6주·6인 팀 프로젝트, 센서 데이터 파이프라인·Infra/DevOps·FE 담당* | 비공개 레포
+<table>
+  <tr>
+    <td valign="top" align="center" width="180"><strong><code>2026</code></strong><br>Problem Setter</td>
+    <td width="690"><strong><a href="https://skoj.site/">SKOJ (SKALA Online Judge)</a></strong><br>
+    Authored about 350 problems for SKALA trainees</td>
+  </tr>
+  <tr>
+    <td valign="top" align="center" width="180"><strong><code>2024–2026</code></strong><br>Setter · Staff</td>
+    <td width="690"><strong>JBNUPC (JBNU Programming Contest)</strong><br>
+    Authored problems and ran the contest</td>
+  </tr>
+  <tr>
+    <td valign="top" align="center" width="180"><strong><code>2024.03–2025.12</code></strong><br>Club</td>
+    <td width="690"><strong>ALPS Algorithm Club</strong><br>
+    Weekly problem-solving study; competed in ICPC and UCPC</td>
+  </tr>
+  <tr>
+    <td valign="top" align="center" width="180"><strong><code>2022–2025</code></strong><br>Contest</td>
+    <td width="690"><strong>UCPC Preliminary</strong><br>
+    240th (2022) · 132nd (2024) · 135th (2025)</td>
+  </tr>
+</table>
 
-  - 설비 20대·센서 135개의 1초 값과 고장 모양 8종을 재현하는 데이터 생성기 개발 (FastAPI · PostgreSQL · Redis)
-  - GitHub Actions 기반 AWS EKS 자동 배포 구축, 테스트 병렬화로 백엔드 CI **9분 14초 → 6분 37초**
-  - 대시보드·설비 현황·AI 진단·정비 보고서 화면 개발 (React · TypeScript)
-  - Kafka로 데이터 생성과 처리를 분리하고, 연결이 끊기면 디스크에 보관했다가 순서대로 재전송
+[![solved.ac](https://mazassumnida.wtf/api/v2/generate_badge?boj=inwooleeme)](https://solved.ac/inwooleeme/)
 
-- ### MCP Assistant <sup>2025.03 – 2025.06</sup>
+## Selected Awards
 
-  *MCP 서버·AI 에이전트 개발, 논문 작성* | [Source Code](https://github.com/InwooLeeme/mcp-assistant) · [Paper](https://www.dbpia.co.kr/journal/articleDetail?nodeId=NODE12288718)
+| Year | Event & Organizer | Award |
+| --- | --- | --- |
+| <strong><code>2025</code></strong> | **JBNU ICPC Contest**<br>College of Engineering, Jeonbuk National University | **Gold** |
+| <strong><code>2025</code></strong> | **Undergraduate Paper Competition**<br>Korean Institute of Information Technology | **Excellent Paper Award** |
+| <strong><code>2024</code></strong> | **JBNU ICPC Contest**<br>College of Engineering, Jeonbuk National University | **Gold** |
+| <strong><code>2024</code></strong> | **7th SW Programming Contest (Honam·Jeju)**<br>SW-Centered University Projects of Chonnam, Kunsan, Sunchon and Jeonbuk National Universities | **Encouragement Award** |
 
-  - 음성 명령으로 음악 재생·PC 애플리케이션 실행을 수행하는 개인 비서 (AutoGen · MCP · FastAPI · React · Electron)
-  - LLM이 실행용 파이썬 코드를 만들던 단계를 없애고 더 가벼운 모델로 교체해 응답 시간 **약 5초 → 2초**
+## Education & Training
 
-- ### Incident Response Agent <sup>2026.10</sup>
+<table>
+  <tr>
+    <td valign="top" align="center" width="180"><strong><code>2026.07–2026.12</code></strong><br>Bootcamp</td>
+    <td width="690"><strong>SKALA (SK AI Leader Academy)</strong><br>
+    Completed the 4th cohort</td>
+  </tr>
+  <tr>
+    <td valign="top" align="center" width="180"><strong><code>2019.03–2026.08</code></strong><br>B.Eng.</td>
+    <td width="690"><strong>Jeonbuk National University</strong><br>
+    Software Engineering</td>
+  </tr>
+</table>
 
-  *개인 프로젝트, 근거 검색과 답변 검증 개선* | [Source Code](https://github.com/InwooLeeme/ai_mini_project)
+## Certifications
 
-  - 모니터링 수치와 장애 대응 매뉴얼을 근거로 원인을 진단하는 에이전트 (LangGraph · MCP · FastAPI · LangSmith)
-  - 키워드 일치 방식의 매뉴얼 선택을 임베딩 검색과 모델 판정을 결합한 RAG로 교체
-  - 답변의 수치는 코드로, 의미는 별도 모델로 검증하고 통과하지 못하면 확인된 수치만 안내
-
-- ### Molecular Toxicity Prediction
-
-  *6인 팀 프로젝트, 모델링 담당*
-
-  - 분자 특성·모델 비교 실험 (Random Forest · ExtraTrees · XGBoost · LightGBM), 최종 학습·예측 노트북 구현
-  - 분자 골격을 고려한 학습·검증 데이터 분리로 데이터 누수 점검
-  - Random Forest·ExtraTrees 앙상블로 **F1 0.8381**
-
-- ### NASDAQ Pattern Chart
-
-  *frontend developer* | [Source Code](https://github.com/InwooLeeme/database-nasdaq)
-
-  - 나스닥 주가 데이터 차트 시각화, React 기반 프론트엔드·UI 개발
-
-- ### InwooLeeme.dev
-
-  *개인 기술 블로그* | [Visit Blog](https://inwooleeme.vercel.app/)
-
-  - 알고리즘 풀이와 개발 경험을 기록하는 Next.js 블로그
-
-## Research
-
-- ### MCP 기반 PC용 개인 음성 비서 시스템 구축 방안 <sup>2025.06</sup>
-
-  *한국정보기술학회 2025 하계종합학술대회 및 대학생논문경진대회* | [Read Paper](https://www.dbpia.co.kr/journal/articleDetail?nodeId=NODE12288718)
-
-  - 우수논문상(동상) 수상
-  - MCP 서버·AI 에이전트 구현 및 논문 작성
-
-## Algorithm
-[![Solved.ac Profile](http://mazassumnida.wtf/api/v2/generate_badge?boj=inwooleeme)](https://solved.ac/inwooleeme/)
-
-<details>
-<summary>UCPC 예선 기록</summary>
-
-| 연도 | 순위 |
-| :---: | :---: |
-| 2025 | 135위 |
-| 2024 | 132위 |
-| 2022 | 240위 |
-
-</details>
-
-## Awards
-
-| 수상일자 | 대회 및 활동명 | 수여 기관 | 수상 |
-| :--- | :--- | :--- | :--- |
-| **2025.10.20** | 2025 전북대 ICPC 경시대회 | 전북대 공과대학 | 🥇 금상 |
-| **2025.06.13** | 한국정보기술학회 대학생 논문경진대회 | 한국정보기술학회 | 🥉 우수논문상 (동상) |
-| **2024.11.13** | 2024 전북대 ICPC 경시대회 | 전북대 공과대학 | 🥇 금상 |
-| **2024.10.11** | 제7회 SW프로그래밍 경진대회 (호남·제주권) | 전남대·군산대·순천대·전북대 SW중심대학사업단 | 🎖️ 장려상 |
-
-## Certificates
-
-| 취득일 | 자격증 | 발급 기관 |
-| :--- | :--- | :--- |
-| **2026.12** | SQL 개발자 (SQLD) | 한국데이터산업진흥원 |
-| **2026.03** | 데이터분석 준전문가 (ADsP) | 한국데이터산업진흥원 |
-| **2025.12** | 정보처리기사 | 한국산업인력공단 |
-| **2025.10** | 한국사능력검정시험 1급 | 국사편찬위원회 |
-
-## Tech Stack
-
-| 분야 | 기술 |
-| :--- | :--- |
-| **Languages** | <img src="https://skillicons.dev/icons?i=cpp,py,ts,js" height="36" alt="C++, Python, TypeScript, JavaScript" /> |
-| **Backend** | <img src="https://skillicons.dev/icons?i=fastapi,kafka" height="36" alt="FastAPI, Kafka" /> |
-| **Frontend** | <img src="https://skillicons.dev/icons?i=nextjs,react,vue,electron" height="36" alt="Next.js, React, Vue, Electron" /> |
-| **Database** | <img src="https://skillicons.dev/icons?i=postgres,redis,sqlite" height="36" alt="PostgreSQL, Redis, SQLite" /> |
-| **DevOps · Tools** | <img src="https://skillicons.dev/icons?i=docker,githubactions,linux,git,vercel" height="36" alt="Docker, GitHub Actions, Linux, Git, Vercel" /> <br/> ![Amazon EKS](https://img.shields.io/badge/Amazon%20EKS-FF9900?style=flat-square&logo=amazoneks&logoColor=white) |
-| **AI · Agent** | ![LangGraph](https://img.shields.io/badge/LangGraph-1C3C3C?style=flat-square&logo=langchain&logoColor=white) ![MCP](https://img.shields.io/badge/MCP-191919?style=flat-square) ![Whisper](https://img.shields.io/badge/Whisper-412991?style=flat-square&logo=openai&logoColor=white) |
+<code>Engineer Information Processing</code> <code>SQLD</code> <code>ADsP</code> <code>Korean History Proficiency Test Level 1</code>
