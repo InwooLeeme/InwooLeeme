@@ -1,4 +1,4 @@
-<h1 align="center">InwooLeeme</h1>
+<h1 align="center">이인우</h1>
 
 <p align="center">
   <strong>백엔드 · AI 에이전트 개발자</strong><br>
