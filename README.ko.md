@@ -28,7 +28,7 @@ SKALA 최종 프로젝트 90팀 중 5위 · 비공개 레포</p>
 
 <h3><img src="./assets/solar.svg" alt="" width="32" height="32" align="middle"> &nbsp;<a href="https://github.com/InwooLeeme/aiOps">태양광 발전량 예측 AIOps</a> &nbsp; <strong><code>2026.10–12</code></strong></h3>
 
-<p><strong>개발 구현 (5인 팀)</strong></p>
+<p><strong>예측 모델 · API · 자동 재학습 개발 (5인 팀)</strong></p>
 
 - 제주 지역의 다음 날 총발전량 예측, 성능 저하 감시·자동 재학습·검증 후 모델 교체
 - 대상일 기상예보를 입력에 추가해 2024년 테스트 RMSE **515 → 298MWh** (하루 전 예보, 201일)

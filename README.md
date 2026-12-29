@@ -28,7 +28,7 @@
 
 <h3><img src="./assets/solar.svg" alt="" width="32" height="32" align="middle"> &nbsp;<a href="https://github.com/InwooLeeme/aiOps">Solar Power Forecasting AIOps</a> &nbsp; <strong><code>2026.10–12</code></strong></h3>
 
-<p><strong>Development (Team of 5)</strong></p>
+<p><strong>Forecasting Model · API · Automated Retraining (Team of 5)</strong></p>
 
 - Forecasts next-day total solar generation in Jeju, with performance monitoring, automated retraining and validated model replacement
 - Added target-day weather forecasts, lowering 2024 test RMSE from **515 to 298 MWh** (day-ahead forecasts, 201 days)
