@@ -19,9 +19,8 @@
 <p><strong>Sensor Data Pipeline · Infra/DevOps · Frontend (Team of 6)</strong><br>
 5th of 90 teams in the SKALA final project · Private repository</p>
 
-- Solely built a data generator that simulates 1-second values from 135 sensors on 20 machines, with **8 fault patterns**
+- Solely built a data generator that simulates 1-second values from 135 sensors on 20 machines
 - Set up automated AWS EKS deployment and parallelized tests, cutting backend CI time by **28%** (9m 14s → 6m 37s)
-- Built screens first with a mock server and OpenAPI-generated types, then demoed on the deployed environment **3 days** after connecting the real API
 - Implemented the Kafka architecture proposed by the team, buffering values to disk during disconnects and resending them in order
 
 <p><code>Python</code> <code>FastAPI</code> <code>PostgreSQL</code> <code>Redis</code> <code>Kafka</code> <code>React</code> <code>TypeScript</code> <code>AWS EKS</code> <code>GitHub Actions</code></p>
@@ -43,7 +42,6 @@
 - Diagnoses incident causes from monitoring metrics and runbooks
 - Replaced keyword-based runbook selection with RAG combining embedding search and model judgment
 - Target selection **7/9 → 9/9**, required document retrieval **4/6 → 5/6** (same 9 requests, single run)
-- Checks figures in code and meaning with a separate model; returns only verified figures if checks fail
 
 <p><code>LangGraph</code> <code>MCP</code> <code>FastAPI</code> <code>LangSmith</code></p>
 

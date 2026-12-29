@@ -19,9 +19,8 @@
 <p><strong>센서 데이터 파이프라인 · Infra/DevOps · FE (6인 팀)</strong><br>
 SKALA 최종 프로젝트 90팀 중 5위 · 비공개 레포</p>
 
-- 설비 20대·센서 135개의 1초 값과 고장 모양 **8종**을 재현하는 데이터 생성기 단독 개발
+- 설비 20대·센서 135개의 1초 값을 만드는 데이터 생성기 단독 개발
 - AWS EKS 자동 배포 구성, 테스트 병렬화로 백엔드 CI 시간 **28% 단축** (9분 14초 → 6분 37초)
-- 목 서버와 OpenAPI 타입 자동 생성으로 화면을 먼저 완성, 실제 API 연결 **3일 만에** 배포 환경 시연
 - 팀이 제안한 Kafka 구조를 구현, 연결이 끊기면 값을 디스크에 보관했다가 순서대로 재전송
 
 <p><code>Python</code> <code>FastAPI</code> <code>PostgreSQL</code> <code>Redis</code> <code>Kafka</code> <code>React</code> <code>TypeScript</code> <code>AWS EKS</code> <code>GitHub Actions</code></p>
@@ -43,7 +42,6 @@ SKALA 최종 프로젝트 90팀 중 5위 · 비공개 레포</p>
 - 모니터링 수치와 장애 대응 매뉴얼을 근거로 원인을 진단
 - 키워드 일치 방식의 매뉴얼 선택을 임베딩 검색 + 모델 판정 RAG로 교체
 - 진단 대상 선택 **7/9 → 9/9**, 필수 문서 검색 **4/6 → 5/6** (같은 9개 요청, 1회 측정)
-- 수치는 코드로, 의미는 별도 모델로 검증하고 실패 시 확인된 수치만 안내
 
 <p><code>LangGraph</code> <code>MCP</code> <code>FastAPI</code> <code>LangSmith</code></p>
 
